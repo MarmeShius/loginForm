@@ -1,0 +1,102 @@
+body {
+  font-family: cursive;
+  background: #f2f2f2;
+  display: flex;
+  height: 100vh;
+  justify-content: center;
+  align-items: center;
+  background:repeating-linear-gradient(to right, rgb(194, 107, 202),rgb(151, 63, 138) 10%);
+}
+
+.login-box {
+  background: rgb(246, 162, 233);
+  padding: 20px;
+  border-radius: 50px;
+  align-items: center;
+  justify-content: center;
+  width: 350px;
+  border: 3px solid rgb(65, 61, 61);
+  box-sizing: border-box;
+  margin-right: 10px;
+  height: 400px;
+}
+
+h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.input-box {
+  margin-bottom: 15px;
+  margin-right: 15px;
+}
+
+label {
+  display: block;
+  margin-bottom: 5px;
+  font-size: 14px;
+}
+
+input {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+}
+
+button {
+  width: 100px;
+  padding: 10px;
+  align-items: center;
+  background: #a33fca;
+  border: none;
+  color: white;
+  border-radius: 4px;
+  cursor: pointer;
+
+  margin: 12px auto;       
+  display: block;  
+  font-family: cursive;
+}
+
+button:hover {
+  background: #8a6588;
+  letter-spacing: 2px;
+  color: rgb(11, 6, 6);
+  width: 150px;
+  border-radius: 6px;
+  transition: 2s;
+
+
+}
+
+#message {
+  margin-top: 10px;
+  text-align: center;
+  font-size: 14px;
+}
+@media (max-width: 480px) {
+  .login-box {
+    padding: 15px;
+    border-radius: 15px;
+  }
+
+  h2 {
+    font-size: 18px;
+  }
+
+  input {
+    font-size: 13px;
+    padding: 8px;
+  }
+
+  button {
+    width: 100%;      /* full width button on small screens */
+    font-size: 14px;
+  }
+
+  button:hover {
+    width: 100%;      /* don’t grow on hover for small screens */
+    letter-spacing: 0.5px;
+  }
+}
